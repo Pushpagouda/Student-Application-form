@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background: #f1f4f9;
+color: #333;
+padding: 30px 15px;
+}
+
+.container {
+max-width: 950px;
+margin: auto;
+background: white;
+border-radius: 10px;
+box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+overflow: hidden;
+}
+
+/* Header */
+
+.header {
+background: #18365f;
+color: white;
+text-align: center;
+padding: 35px 20px;
+}
+
+.header h1 {
+font-size: 28px;
+letter-spacing: 1px;
+margin-bottom: 10px;
+}
+
+.header p {
+font-size: 14px;
+color: #dce5f5;
+}
+
+/* Form */
+
+form {
+padding: 35px;
+}
+
+form h2 {
+color: #18365f;
+font-size: 19px;
+border-bottom: 2px solid #dce5f5;
+padding-bottom: 12px;
+margin: 25px 0 20px;
+}
+
+.form-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+}
+
+.input-group {
+display: flex;
+flex-direction: column;
+margin-bottom: 20px;
+}
+
+.input-group label {
+font-size: 14px;
+font-weight: bold;
+margin-bottom: 9px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccd3df;
+border-radius: 5px;
+font-size: 14px;
+outline: none;
+background: #fff;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+border-color: #2463a6;
+box-shadow: 0 0 4px rgba(36,99,166,0.2);
+}
+
+.input-group textarea {
+resize: vertical;
+}
+
+/* Declaration */
+
+.declaration {
+display: flex;
+gap: 12px;
+align-items: flex-start;
+font-size: 14px;
+line-height: 1.6;
+}
+
+.declaration input {
+margin-top: 4px;
+}
+
+/* Buttons */
+
+.buttons {
+display: flex;
+gap: 15px;
+margin-top: 30px;
+}
+
+button {
+padding: 13px 25px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 14px;
+font-weight: bold;
+}
+
+.submit-btn {
+background: #18365f;
+color: white;
+}
+
+.submit-btn:hover {
+background: #28588f;
+}
+
+.reset-btn {
+background: #e7ebf2;
+color: #333;
+}
+
+.reset-btn:hover {
+background: #d3d9e3;
+}
+
+/* Success Message */
+
+#successMessage {
+margin: 0 35px;
+color: #16743b;
+font-weight: bold;
+line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+background: #f5f7fa;
+text-align: center;
+padding: 20px;
+color: #777;
+font-size: 13px;
+margin-top: 30px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+.form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
+form {
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 22px;
+}
+
+.buttons {
+    flex-direction: column;
+}
+
+button {
+    width: 100%;
+}
+
+}
